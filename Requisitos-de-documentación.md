@@ -10,19 +10,24 @@ Se trata de un juego basado en PAC-MAN, con el cambio de que este se trata de un
 
 ## I.3 Instrucciones para el jugador.
 1. Usa las flechas en pantalla para moverte por el mapa.
-2. En caso de chocar con otro jugador se 
+2. En caso de chocar con otro jugador ...
 
 ## I.4 FAQ y resolución de problemas.
+1. 
 
 # II. Manual para el administrador (USUARIO-ADMINISTRADOR).
 
 ## II.1 Introducción.
+1.
 
 ## II.2 Reglas de configuración.
+1.
 
 ## II.3 Instrucciones para el administrador.
+1.
 
 ## II.4 FAQ y resolución de problemas.
+1.
 
 # III. Reporte técnico.
 
