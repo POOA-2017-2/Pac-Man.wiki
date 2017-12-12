@@ -1,8 +1,8 @@
-Bienvenidos al proyecto de ejemplo.
+Bienvenidos al proyecto del juego de PACMAN
 
 # I Introducción
 
-Pendiente.
+En este proyecto se implementara una versión de PAC-MAN multijugador.
 
 
 # II Objetivo
