@@ -13,12 +13,11 @@ Se trata de un juego basado en PAC-MAN, con el cambio de que este se trata de un
 2. En caso de chocar con otro jugador ...
 
 ## I.4 FAQ y resolución de problemas.
-1. 
 
 # II. Manual para el administrador (USUARIO-ADMINISTRADOR).
 
 ## II.1 Introducción.
-1.
+Se trata de una aplicación cliente servidor basada en el juego de PACMAN.
 
 ## II.2 Reglas de configuración.
 1.
