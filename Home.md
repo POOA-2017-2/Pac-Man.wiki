@@ -1,29 +1,15 @@
-# I. Manual para el jugador (USUARIO-CLIENTE).
+Bienvenidos al proyecto de ejemplo.
 
-## I.1 Introducción.
+# I Introducción
 
-## I.2 Reglas del juego.
+Pendiente.
 
-## I.3 Instrucciones para el jugador.
 
-## I.4 FAQ y resolución de problemas.
+# II Objetivo
 
-# II. Manual para el administrador (USUARIO-ADMINISTRADOR).
+Desarrollar un prototipo de una aplicación cliente-servidor que implemente un juego donde múltiples clientes puedan interactuar y/o colaborar dentro de él de acuerdo a una configuración establecida por un administrador. 
 
-## II.1 Introducción.
-
-## II.2 Reglas de configuración.
-
-## II.3 Instrucciones para el administrador.
-
-## II.4 FAQ y resolución de problemas.
-
-# III. Reporte técnico.
-
-## III.1 Introducción
-
-## III.2 Requisitos del sistema.
-
-## III.3 Especificaciones técnicas.
-
-## III.4 Instrucciones para el programador.
+# III. Requisitos para el prototipo.
+1. [[Requisitos del sistema]].
+2. [[Requisitos de documentación]].
+3. [[Rúbrica de evaluación del prototipo final]].
