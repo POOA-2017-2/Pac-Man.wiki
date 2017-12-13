@@ -10,7 +10,7 @@
 PLANTILLA HISTORIA DE USUARIO: Yo como un **[Rol]**, necesito **[Descripción de la funcionalidad]**, con la finalidad de **[Descripción de la consecuencia]**.
 
 ## II.1 Historias de usuario-administrador
-* Yo como un **ADMINISTRADOR**, necesito **[Descripción de la funcionalidad]**, con la finalidad de **[Descripción de la consecuencia]**.
+* Yo como un **ADMINISTRADOR**, necesito conocer como se relacionan las clases entre si de la seccion servidor con la finalidad como expandir el proyecto a mas jugadores.
 
 ## II.2 Historias de usuario-cliente
-* Yo como un **CLIENTE**, necesito **[Descripción de la funcionalidad]**, con la finalidad de **[Descripción de la consecuencia]**.
+* Yo como un **CLIENTE**, necesito conocer las reglas del juego PAC-MAN y como poder inicialisar el programa ya sea en multijugador o un solo jugador, con la finalidad de poder establecer una partida ya sea individualmente o multijugador. 
