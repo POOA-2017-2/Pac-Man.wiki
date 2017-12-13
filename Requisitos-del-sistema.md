@@ -1,14 +1,3 @@
-Requisitos del sistema
-Minimo:
-OS: Windows XP, Windows Vista, Windows 7, Windows 8
-Procesesador: 1 GHz or faster 32-bit (x86) or 64-bit (x64) processor
-Memoria: 1 GB RAM
-Graficas: DirectX 9 graphics device
-DirectX: Version 9.0c
-Red: Broadband Internet connection
-Almacenamiento: 500 MB available space
-Tarjeta de sonido: DirectX 9 sound device
-
 # I. Requisitos funcionales
 1. El prototipo refleja un análisis orientado a objetos consistente con la lógica el problema propuesto e implementa un diseño orientado a objetos consistente con la lógica de la solución propuesta.
 2. El prototipo sigue una arquitectura en "biblioteca de clases" y "aplicaión cliente-servidor", y es fácil de interpretar el código producido por los desarrolladores.
