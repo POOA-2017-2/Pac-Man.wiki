@@ -36,7 +36,6 @@ El codigo funcional del juego esta comentado en cada seccion que indica la relac
 Las clases implementadas se instanciaran primeramente como un solo jugador y posteriormente en la funcion cliente servidor.
 
 ## III.2 Requisitos del sistema.
-Minimo:
 1. OS: Windows XP, Windows Vista, Windows 7, Windows 8.
 2. Procesesador: 1 GHz or faster 32-bit (x86) or 64-bit (x64) processor.
 3. Memoria: 1 GB RAM.
