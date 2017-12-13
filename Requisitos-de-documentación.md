@@ -23,7 +23,7 @@ Se trata de una aplicación cliente servidor basada en el juego de PACMAN.
 1. Se iniciara el servidor con ip local usando local host o su equivalente(127.0.0.1)
 
 ## II.3 Instrucciones para el administrador.
-1.VErificar servidor siempre este activo
+1. Verificar servidor siempre este activo
 
 ## II.4 FAQ y resolución de problemas.
 1. En caso de fallo del programa cerrar terminal y volver a iniciar.
