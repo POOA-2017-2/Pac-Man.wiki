@@ -20,20 +20,32 @@ Se trata de un juego basado en PAC-MAN, con el cambio de que este se trata de un
 Se trata de una aplicación cliente servidor basada en el juego de PACMAN.
 
 ## II.2 Reglas de configuración.
-1.
+1. Se iniciara el servidor con ip local usando local host o su equivalente(127.0.0.1)
 
 ## II.3 Instrucciones para el administrador.
-1.
+1.VErificar servidor siempre este activo
 
 ## II.4 FAQ y resolución de problemas.
-1.
+1. En caso de fallo del programa cerrar terminal y volver a iniciar.
+2. Asegurarse de que se inicie primero el servidor y posteriormente los clientes.
 
 # III. Reporte técnico.
 
 ## III.1 Introducción
+El codigo funcional del juego esta comentado en cada seccion que indica la relacion de cada una de las clases o su funcionalidad.
+Las clases implementadas se instanciaran primeramente como un solo jugador y posteriormente en la funcion cliente servidor.
 
 ## III.2 Requisitos del sistema.
-
+Minimo:
+OS: Windows XP, Windows Vista, Windows 7, Windows 8
+Procesesador: 1 GHz or faster 32-bit (x86) or 64-bit (x64) processor
+Memoria: 1 GB RAM
+Graficas: DirectX 9 graphics device
+DirectX: Version 9.0c
+Red: Broadband Internet connection
+Almacenamiento: 500 MB available space
+Tarjeta de sonido: DirectX 9 sound device
 ## III.3 Especificaciones técnicas.
 
 ## III.4 Instrucciones para el programador.
+El codigo se implementara en primera instancion como juego local en una sola maquina de un solo jugador teniendo la opcion de seleccionar la opcion de multijugador. Primeramente se iniciara el servidor y despues los clientes dependiendo la cantidad de jugadores que se deseen. El juego a presentar sera solamente de dos jugadores con la posibilidad a ser ampliado a un maximo de 4 jugadores.
