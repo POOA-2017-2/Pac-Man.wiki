@@ -37,8 +37,8 @@ Las clases implementadas se instanciaran primeramente como un solo jugador y pos
 
 ## III.2 Requisitos del sistema.
 Minimo:
-OS: Windows XP, Windows Vista, Windows 7, Windows 8.
-Procesesador: 1 GHz or faster 32-bit (x86) or 64-bit (x64) processor.
+1. OS: Windows XP, Windows Vista, Windows 7, Windows 8.
+2. Procesesador: 1 GHz or faster 32-bit (x86) or 64-bit (x64) processor.
 Memoria: 1 GB RAM.
 Graficas: DirectX 9 graphics device.
 DirectX: Version 9.0c.
