@@ -37,14 +37,15 @@ Las clases implementadas se instanciaran primeramente como un solo jugador y pos
 
 ## III.2 Requisitos del sistema.
 Minimo:
-OS: Windows XP, Windows Vista, Windows 7, Windows 8
-Procesesador: 1 GHz or faster 32-bit (x86) or 64-bit (x64) processor
-Memoria: 1 GB RAM
-Graficas: DirectX 9 graphics device
-DirectX: Version 9.0c
-Red: Broadband Internet connection
-Almacenamiento: 500 MB available space
-Tarjeta de sonido: DirectX 9 sound device
+OS: Windows XP, Windows Vista, Windows 7, Windows 8.
+Procesesador: 1 GHz or faster 32-bit (x86) or 64-bit (x64) processor.
+Memoria: 1 GB RAM.
+Graficas: DirectX 9 graphics device.
+DirectX: Version 9.0c.
+Red: LAN.
+Almacenamiento: 500 MB available space.
+Tarjeta de sonido: DirectX 9 sound device.
+
 ## III.3 Especificaciones técnicas.
 
 ## III.4 Instrucciones para el programador.
