@@ -7,8 +7,6 @@
 
 # II. Historias de usuario
 
-PLANTILLA HISTORIA DE USUARIO: Yo como un **[Rol]**, necesito **[Descripción de la funcionalidad]**, con la finalidad de **[Descripción de la consecuencia]**.
-
 ## II.1 Historias de usuario-administrador
 * Yo como un **ADMINISTRADOR**, necesito conocer como se relacionan las clases entre si de la seccion servidor con la finalidad como expandir el proyecto a mas jugadores.
 
